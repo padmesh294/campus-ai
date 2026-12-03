@@ -1,0 +1,52 @@
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+/* =================================
+   CAMPUS AI — IMPROVE TEXT VISIBILITY
+================================= */
+
+body {
+  color: #172033;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: #111827;
+}
+
+/* Paragraphs and supporting text */
+p, label, small {
+  color: #34445a;
+}
+
+/* Dashboard cards */
+.stat-card p,
+.card p,
+.dashboard-card p {
+  color: #34445a;
+}
+
+/* Navigation text */
+.sidebar a,
+.sidebar span {
+  color: #e2e8f0;
+}
+
+/* Form placeholders */
+input::placeholder,
+textarea::placeholder {
+  color: #64748b;
+  opacity: 1;
+}
+
+/* Table and secondary text */
+td, th {
+  color: #263449;
+}

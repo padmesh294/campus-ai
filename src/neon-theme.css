@@ -1,0 +1,688 @@
+
+/* =========================================
+   CAMPUS AI — NEON GREEN THEME
+   Keeps existing page layouts and functionality
+========================================= */
+
+:root {
+  --bg-main: #050805;
+  --bg-sidebar: #080d09;
+  --bg-card: #0c140d;
+  --bg-card-hover: #101c11;
+  --green: #83f45b;
+  --green-light: #a2ff78;
+  --green-dark: #39c92d;
+  --green-glow: rgba(131, 244, 91, 0.22);
+  --text-main: #f4f8f2;
+  --text-muted: #a4b2a2;
+  --border: rgba(131, 244, 91, 0.15);
+  --radius: 20px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+html {
+  background: var(--bg-main);
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 80% 5%, rgba(35, 100, 35, 0.12), transparent 35%),
+    var(--bg-main) !important;
+  color: var(--text-main) !important;
+  font-family: Inter, Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* =========================================
+   GLOBAL TEXT
+========================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text-main);
+}
+
+p,
+label,
+small {
+  color: var(--text-muted);
+}
+
+a {
+  color: var(--green-light);
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--green);
+  color: #061006;
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070b07;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #31552d;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--green);
+}
+
+/* =========================================
+   MAIN APP BACKGROUND
+========================================= */
+
+.app,
+.app-container,
+.main-content,
+.page-content,
+.content,
+.dashboard,
+.dashboard-page,
+.recommendations-page,
+.analytics-page,
+.assistant-page,
+.academics-page,
+.study-planner-page,
+.career-page,
+.scholarships-page,
+.resume-page,
+.notifications-page {
+  background-color: transparent;
+  color: var(--text-main);
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.sidebar,
+aside,
+.sidebar-container {
+  background: var(--bg-sidebar) !important;
+  border-right: 1px solid var(--border) !important;
+  color: var(--text-main) !important;
+}
+
+.sidebar h1,
+.sidebar h2,
+.sidebar .logo,
+.logo,
+.brand {
+  color: var(--text-main);
+}
+
+.sidebar a,
+.sidebar button,
+.sidebar nav a,
+.sidebar nav button,
+.nav-link,
+.sidebar-link {
+  color: #d7e3d4;
+  border-radius: 12px;
+  transition: 0.25s ease;
+}
+
+.sidebar a:hover,
+.sidebar button:hover,
+.nav-link:hover,
+.sidebar-link:hover {
+  background: rgba(131, 244, 91, 0.09) !important;
+  color: var(--green-light) !important;
+}
+
+.sidebar .active,
+.sidebar a.active,
+.nav-link.active,
+.sidebar-link.active,
+.active-link {
+  background: linear-gradient(110deg, #8df45f, #55ce3b) !important;
+  color: #061006 !important;
+  box-shadow: 0 0 24px rgba(131, 244, 91, 0.2);
+  font-weight: 700;
+}
+
+.sidebar .active svg,
+.nav-link.active svg {
+  color: #061006 !important;
+}
+
+/* =========================================
+   HEADERS
+========================================= */
+
+header,
+.page-header,
+.dashboard-header,
+.recommendations-header {
+  color: var(--text-main);
+}
+
+.page-header h1,
+.dashboard-header h1,
+.recommendations-header h1 {
+  color: #fff;
+}
+
+.page-header p,
+.dashboard-header p {
+  color: var(--text-muted);
+}
+
+/* =========================================
+   CARDS AND PANELS
+========================================= */
+
+.card,
+.stat-card,
+.stat-box,
+.dashboard-card,
+.panel,
+.section-card,
+.recommendation-card,
+.recommendations-stat-card,
+.analytics-card,
+.subject-card,
+.session-card,
+.scholarship-card,
+.application-card,
+.resume-card,
+.notification-card,
+.task-card,
+.activity-card,
+.chart-card,
+.info-card,
+.metric-card {
+  background: linear-gradient(145deg, #111b12, #090f0a) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius);
+  color: var(--text-main);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.22);
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.card:hover,
+.stat-card:hover,
+.dashboard-card:hover,
+.recommendation-card:hover,
+.subject-card:hover,
+.session-card:hover,
+.scholarship-card:hover,
+.application-card:hover {
+  border-color: rgba(131, 244, 91, 0.4) !important;
+}
+
+/* =========================================
+   DASHBOARD HERO
+========================================= */
+
+.hero,
+.hero-section,
+.welcome-section,
+.dashboard-hero,
+.ai-hero,
+.recommendation-hero {
+  background:
+    radial-gradient(circle at 85% 40%, rgba(83, 255, 68, 0.15), transparent 35%),
+    linear-gradient(120deg, #0d160e, #101d10 55%, #071008) !important;
+  border: 1px solid rgba(131, 244, 91, 0.25) !important;
+  border-radius: 24px;
+  color: white;
+  box-shadow: 0 0 35px rgba(80, 220, 60, 0.06);
+}
+
+.hero h1,
+.hero h2,
+.hero-section h1,
+.welcome-section h1,
+.dashboard-hero h1 {
+  color: #fff;
+}
+
+.hero span,
+.hero strong,
+.welcome-section span {
+  color: var(--green);
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+button,
+.primary-button,
+.btn-primary,
+.add-button,
+.submit-button,
+.save-button,
+.action-button {
+  transition: 0.25s ease;
+}
+
+.primary-button,
+.btn-primary,
+.add-button,
+.submit-button,
+.save-button,
+.action-button,
+button.primary {
+  background: linear-gradient(110deg, #94f765, #55d83b) !important;
+  color: #071006 !important;
+  border: 1px solid rgba(180, 255, 150, 0.4) !important;
+  border-radius: 12px;
+  font-weight: 700;
+  box-shadow: 0 5px 20px rgba(100, 240, 75, 0.12);
+}
+
+.primary-button:hover,
+.btn-primary:hover,
+.add-button:hover,
+.submit-button:hover,
+.save-button:hover,
+.action-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(100, 240, 75, 0.25);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.secondary-button,
+.btn-secondary,
+button.secondary {
+  background: #142016 !important;
+  border: 1px solid var(--border) !important;
+  color: var(--green-light) !important;
+  border-radius: 12px;
+}
+
+.secondary-button:hover,
+.btn-secondary:hover {
+  background: #1b2c1b !important;
+}
+
+/* =========================================
+   INPUTS
+========================================= */
+
+input,
+select,
+textarea {
+  background: #0c150d !important;
+  border: 1px solid rgba(131, 244, 91, 0.2) !important;
+  color: #f4f8f2 !important;
+  border-radius: 12px;
+  outline: none;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #778776 !important;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--green) !important;
+  box-shadow: 0 0 0 3px rgba(131, 244, 91, 0.1) !important;
+}
+
+option {
+  background: #101a11;
+  color: white;
+}
+
+/* =========================================
+   AI ASSISTANT
+========================================= */
+
+.chat-container,
+.chat-wrapper,
+.assistant-container,
+.assistant-chat,
+.chat-box {
+  background: #0b120c !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 22px;
+  color: var(--text-main);
+}
+
+.chat-messages,
+.messages-container,
+.chat-body,
+.chat-window {
+  background: #080e09 !important;
+  color: var(--text-main);
+}
+
+.message,
+.chat-message,
+.bot-message,
+.assistant-message {
+  background: #142017 !important;
+  color: #edf6eb !important;
+  border: 1px solid rgba(131, 244, 91, 0.14) !important;
+  border-radius: 16px;
+}
+
+.user-message,
+.message.user {
+  background: linear-gradient(120deg, #316f28, #245c22) !important;
+  color: white !important;
+  border: 1px solid rgba(131, 244, 91, 0.25) !important;
+}
+
+.chat-input-area,
+.chat-footer,
+.suggestion-area {
+  background: #0b120c !important;
+  border-top: 1px solid var(--border) !important;
+}
+
+.suggestion-chip,
+.chat-suggestion,
+.suggested-question {
+  background: #132016 !important;
+  color: var(--green-light) !important;
+  border: 1px solid rgba(131, 244, 91, 0.3) !important;
+  border-radius: 30px;
+}
+
+.suggestion-chip:hover,
+.chat-suggestion:hover,
+.suggested-question:hover {
+  background: #203a20 !important;
+}
+
+/* =========================================
+   RECOMMENDATIONS
+========================================= */
+
+.recommendations-summary,
+.recommendations-activity,
+.recommendations-toolbar {
+  background: #101a11 !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text-main);
+  border-radius: 18px;
+}
+
+.recommendation-card {
+  background: linear-gradient(145deg, #111c12, #0a100b) !important;
+}
+
+.recommendation-icon {
+  background: rgba(131, 244, 91, 0.12) !important;
+  color: var(--green) !important;
+}
+
+.recommendation-priority {
+  border-radius: 30px;
+}
+
+.priority-high {
+  background: rgba(255, 70, 70, 0.14) !important;
+  color: #ff8585 !important;
+}
+
+.priority-medium {
+  background: rgba(255, 184, 70, 0.14) !important;
+  color: #ffc56e !important;
+}
+
+.priority-low {
+  background: rgba(131, 244, 91, 0.13) !important;
+  color: var(--green-light) !important;
+}
+
+/* =========================================
+   TABLES
+========================================= */
+
+table {
+  background: transparent;
+  color: var(--text-main);
+  border-color: var(--border);
+}
+
+thead,
+th {
+  background: #142016 !important;
+  color: var(--green-light) !important;
+}
+
+td,
+tr {
+  border-color: rgba(131, 244, 91, 0.1) !important;
+  color: #dce8d9;
+}
+
+tbody tr:hover {
+  background: rgba(131, 244, 91, 0.045) !important;
+}
+
+/* =========================================
+   BADGES AND STATUS
+========================================= */
+
+.badge,
+.status-badge,
+.tag,
+.category-badge {
+  border-radius: 30px;
+}
+
+.success,
+.status-success,
+.completed {
+  color: var(--green-light);
+}
+
+.status-pending,
+.pending {
+  color: #ffd27b;
+}
+
+.status-danger,
+.error {
+  color: #ff8585;
+}
+
+/* =========================================
+   PROGRESS BARS
+========================================= */
+
+progress,
+.progress-bar,
+.progress-fill,
+.progress-inner {
+  accent-color: var(--green);
+}
+
+.progress-track,
+.progress-bg,
+.progress-container {
+  background: #1b291c !important;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.progress-fill,
+.progress-inner {
+  background: linear-gradient(90deg, #48c936, #a1ff73) !important;
+  border-radius: 30px;
+  box-shadow: 0 0 12px rgba(131, 244, 91, 0.25);
+}
+
+/* =========================================
+   ICONS
+========================================= */
+
+svg {
+  flex-shrink: 0;
+}
+
+.stat-icon,
+.card-icon,
+.feature-icon {
+  background: rgba(131, 244, 91, 0.1);
+  color: var(--green-light);
+  border: 1px solid rgba(131, 244, 91, 0.2);
+  border-radius: 14px;
+}
+
+/* =========================================
+   DIVIDERS
+========================================= */
+
+hr,
+.divider,
+.section-divider {
+  border-color: rgba(131, 244, 91, 0.13) !important;
+}
+
+/* =========================================
+   EMPTY STATES AND ALERTS
+========================================= */
+
+.empty-state,
+.recommendations-empty {
+  background: #0e170f;
+  border: 1px dashed rgba(131, 244, 91, 0.25);
+  border-radius: 18px;
+  color: var(--text-muted);
+}
+
+.error-message {
+  background: rgba(255, 75, 75, 0.1);
+  border: 1px solid rgba(255, 75, 75, 0.25);
+  color: #ff9999;
+  border-radius: 12px;
+}
+
+.success-message {
+  background: rgba(131, 244, 91, 0.1);
+  border: 1px solid rgba(131, 244, 91, 0.25);
+  color: var(--green-light);
+  border-radius: 12px;
+}
+
+/* =========================================
+   FILTERS AND TABS
+========================================= */
+
+.recommendation-filter,
+.filter-button,
+.tab-button,
+.filter-tab {
+  background: #111b12 !important;
+  border: 1px solid var(--border) !important;
+  color: #c8d7c5 !important;
+  border-radius: 30px;
+}
+
+.recommendation-filter.active,
+.filter-button.active,
+.tab-button.active,
+.filter-tab.active {
+  background: var(--green) !important;
+  color: #071006 !important;
+  border-color: var(--green) !important;
+}
+
+/* =========================================
+   NOTIFICATIONS
+========================================= */
+
+.notification-item,
+.notification-row {
+  background: #101a11 !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 14px;
+}
+
+.notification-item.unread,
+.notification-row.unread {
+  border-left: 3px solid var(--green) !important;
+}
+
+/* =========================================
+   SELECTED / CHECKBOX
+========================================= */
+
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--green);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+  .sidebar {
+    background: var(--bg-sidebar) !important;
+  }
+
+  .card,
+  .stat-card,
+  .dashboard-card,
+  .recommendation-card {
+    border-radius: 16px;
+  }
+
+  .hero,
+  .hero-section,
+  .dashboard-hero {
+    border-radius: 18px;
+  }
+}
+
+/* =========================================
+   PRINT
+========================================= */
+
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+}
